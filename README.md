@@ -4,7 +4,9 @@ This repository collects carefully reviewed Quran-related data and creative asse
 
 [Try the app](https://quran-repeat.vercel.app/) · [Propose a change](https://github.com/mrhili/quran-repeat/issues) · [Developer on GitHub](https://github.com/mrhili)
 
-**Build a data contribution without editing JSON by hand:** open the standalone [Arabic contributor builder](public/builder/README.md). It runs locally with plain HTML/CSS/JavaScript, checks references and links, and downloads the unchanged originals together with your proposed changes. It does not contain or expose the private React app.
+**Build a data contribution without editing JSON by hand:** clone this repository or extract its ZIP, then open `public/builder/index.html` in your browser. The [Arabic contributor workshop](public/builder/README.md) loads its bundled data snapshot locally. No server, installation, or folder selection is needed.
+
+Edits are drafts. Validate your changes, then download the review ZIP. Keep the originals as a backup and copy only the intended proposed files into your fork. Review the diff before opening a pull request. The workshop never writes directly to your repository.
 
 ## Why this project needs you
 
@@ -131,7 +133,7 @@ The chapter audio JSON lists reciters and full-surah stream URLs, not MP3 files 
 4. In the pull request, include: exact `chapter:ayah` references, what changed, **why it helps learning**, sources/permissions, whether Quranic text was touched, and screenshots for visual work. Mention any remaining uncertainty.
 5. Expect review and iteration. Passing JSON syntax is necessary but not sufficient: the maintainer also checks Quranic accuracy, learning value, accessibility, asset rights, and integration in the live app.
 
-Do not submit user notes, personal progress, API keys, credentials, downloaded MP3 files, or large generated word-cluster/chapter bundles. Do not run the local builders on a public network; their development endpoints can write project data.
+Do not submit user notes, personal progress, API keys, credentials, downloaded MP3 files, large generated word-cluster/chapter bundles, or the review ZIP and its backups.
 
 ## Maintainer, sources, and attribution
 
